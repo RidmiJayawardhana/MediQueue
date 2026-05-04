@@ -151,5 +151,3 @@ This project helped me strengthen:
 
 
 
-
-Just tell me 👍
